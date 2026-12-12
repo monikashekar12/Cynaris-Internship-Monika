@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6+ JavaScript Playground</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #100d2c, #24205b, #412b83);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            padding: 45px 35px;
+            text-align: center;
+            background: rgba(255,255,255,0.09);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 25px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 8px 18px;
+            border-radius: 30px;
+            background: rgba(150,120,255,0.2);
+            color: #cbbcff;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 7vw, 48px);
+            margin-bottom: 12px;
+            background: linear-gradient(90deg, #ffffff, #b9a3ff);
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            color: #c4c1df;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 35px;
+        }
+
+        .features span {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.12);
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            color: #e0d9ff;
+        }
+
+        .welcome-box {
+            background: rgba(12,10,35,0.4);
+            padding: 25px;
+            border-radius: 18px;
+        }
+
+        .welcome-box h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .welcome-box p {
+            color: #aaa5ce;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #7770a8;
+            border-radius: 10px;
+            outline: none;
+            background: rgba(255,255,255,0.08);
+            color: white;
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        input::placeholder {
+            color: #aaa5ce;
+        }
+
+        input:focus {
+            border-color: #ad91ff;
+            box-shadow: 0 0 12px rgba(173,145,255,0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #8260f5, #b35df0);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(158,105,255,0.4);
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 17px;
+            color: #c8b7ff;
+            line-height: 1.5;
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #9993bd;
+            font-size: 12px;
+        }
+
+        @media(max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="tag">✦ WEEK 1 • DAY 3 • INTERNSHIP PROJECT</div>
+
+        <h1>JavaScript ES6+</h1>
+
+        <p class="subtitle">
+            Explore the power of modern JavaScript.
+            Learn, experiment and build something amazing!
+        </p>
+
+        <div class="features">
+            <span>⚡ Arrow Functions</span>
+            <span>✦ Destructuring</span>
+            <span>💻 Template Literals</span>
+            <span>🚀 Array Methods</span>
+        </div>
+
+        <section class="welcome-box">
+
+            <h2>Ready to Explore?</h2>
+
+            <p>Enter your name and start your coding journey.</p>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your name..."
+            >
+
+            <button id="greetBtn">Let's Get Started →</button>
+
+            <h2 id="message"></h2>
+
+        </section>
+
+        <div class="footer">
+            Designed with JavaScript ES6+ | Cynaris Internship
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
